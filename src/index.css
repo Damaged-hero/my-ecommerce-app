@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, #root {
+    background: linear-gradient(135deg, #0a0a0f 0%, #12051a 100%);
+    color: #e0d9ff;
+    min-height: 100vh;
+    font-family: 'Orbitron', 'Segoe UI', sans-serif; /* Add cyber font later */
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 10px #ff00ff;
+    }
+
+    50% {
+        text-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffff;
+    }
+
+    100% {
+        text-shadow: 0 0 10px #ff00ff;
+    }
+}
